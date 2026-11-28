@@ -1,0 +1,10 @@
+*.db
+*.log
+__pycache__/
+*.pyc
+vector_db/
+indexing_*.log
+monitor_output.log
+api.log
+*.db-shm
+*.db-wal

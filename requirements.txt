@@ -1,0 +1,23 @@
+# Core
+fastapi>=0.109
+uvicorn[standard]>=0.27
+pydantic>=2.5
+
+# Database
+lancedb>=0.8
+sentence-transformers>=2.5
+
+# Text extraction
+pandoc>=2.3  # system package
+# pdftotext (poppler-utils) - system package
+# tesseract-ocr - system package
+
+# Utilities
+watchdog>=3.0
+pyarrow>=14.0
+tqdm>=4.66
+
+# Optional: for richer extraction
+python-magic>=0.4.27
+openpyxl>=3.1
+python-pptx>=0.6
