@@ -31,6 +31,7 @@ class Config:
         r"C:\Users\user\telegram_digest",
         r"C:\Users\user\termagent",
         r"C:\Users\user\whatsapp-bridge",
+        r"C:\Users\user\local_indexer\textbooks",
     ])
 
     # Directories to skip entirely (caches, venvs, node_modules, system dirs, etc.)
