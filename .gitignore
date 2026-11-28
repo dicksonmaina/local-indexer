@@ -8,3 +8,4 @@ monitor_output.log
 api.log
 *.db-shm
 *.db-wal
+*.gz
